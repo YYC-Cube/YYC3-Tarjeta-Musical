@@ -1,0 +1,10 @@
+{
+  "description": "Tarjeta interactiva de Año Nuevo con audio, diseñada para que los niños disfruten y compartan felicitaciones festivas.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
