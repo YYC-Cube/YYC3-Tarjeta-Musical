@@ -22,6 +22,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-57%25-yellow)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 西班牙语互动音乐贺卡「Los 12 meses del año」：12 个月份角色、WebAudio 本地合成旋律、内置语音朗读（voz-meses.mp3）、烟花与派对视觉。纯 SVG/代码绘制，基于 React 19 + Vite 8 + Tailwind CSS 4。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
