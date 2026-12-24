@@ -3,6 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
+  "keywords": ["yyc3-tarjeta-musical", "ai-family", "audio", "coverage-gated", "greeting", "music-app", "musical-card", "spanish", "typescript", "yanyucloudcube", "yyc3"],
   "scripts": {
     "dev": "vite",
     "build": "vite build",
