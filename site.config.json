@@ -1,10 +1,15 @@
 {
-  "description": "Tarjeta interactiva de Año Nuevo con audio, diseñada para que los niños disfruten y compartan felicitaciones festivas.",
+  "description": "带音频的互动新年贺卡，陪伴儿童认识十二个月并分享祝福。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "YYC³ 音乐贺卡 · Los 12 Meses",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
